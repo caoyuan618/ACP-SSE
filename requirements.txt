@@ -1,0 +1,23 @@
+# Core dependencies
+torch>=1.8.0
+torchvision>=0.9.0
+
+# Torch Geometric and its dependencies (for GCN)
+torch-scatter>=2.0.5
+torch-sparse>=0.6.8
+torch-cluster>=1.5.9
+torch-spline-conv>=1.2.1
+torch-geometric>=2.0.0
+
+# Data handling
+numpy>=1.19
+scipy>=1.5.4
+pandas>=1.1.5
+
+# Logging and utilities
+tqdm
+matplotlib
+tensorboard
+
+# Optional: for ImageNet or large-scale data support
+opencv-python
